@@ -15,10 +15,10 @@
 #define MOUSE_HANDLER_H
 #endif
 
-bool Fuad = true;
-bool Azim = false;
-bool Mahfuzur = false;
-bool Ishrak = false;
+bool Hadin = true;
+bool Jannat = false;
+bool Junayet = false;
+bool Hemal = false;
 
 //for day night effect
 bool isNight = false; // Start with night view (set to 0 for day view)
